@@ -1,0 +1,12 @@
+This copy was modified to create a unique variant titled "Lost & Find — Community Board (Unique Edition)".
+Changes made on 2026-01-05:
+- Updated README title and description
+- Changed homepage title and button text in `Frontend/src/pages/Home.jsx`
+- Renamed frontend package in `Frontend/package.json` to avoid name collision
+
+To publish:
+1. Initialize git (if not already): `git init`
+2. Add remote: `git remote add origin <your-repo-url>`
+3. Push: `git push -u origin main`
+
+If you want, provide a GitHub repo URL and I can add the remote and push for you.
